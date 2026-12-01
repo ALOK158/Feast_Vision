@@ -1,0 +1,10 @@
+.git
+.gitignore
+__pycache__
+*.py[cod]
+venv
+.venv
+*.ipynb
+stream.py
+FeastAI.ipynb
+food_classifier_model/food_classifier.keras
